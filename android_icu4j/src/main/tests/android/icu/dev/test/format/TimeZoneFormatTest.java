@@ -942,6 +942,14 @@ public class TimeZoneFormatTest extends CoreTestFmwk {
                 TimeType.UNKNOWN
             },
             {
+                "en",
+                "PST8PDT",
+                dateJan,
+                Style.EXEMPLAR_LOCATION,
+                "Unknown City",
+                TimeType.UNKNOWN
+            },
+            {
                 "ja",
                 "Asia/Tokyo",
                 dateJan,
